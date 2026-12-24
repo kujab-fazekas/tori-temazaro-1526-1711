@@ -33,3 +33,5 @@ js/data/topo.js     térkép: folyók, tavak, helyek, régiók (a vaktérkép pi
 ```
 
 Új kérdés felvétele: a megfelelő `js/data/cN.js` fájl `quiz` tömbjébe egy `{q:'kérdés', a:['válasz','másik elfogadott alak'], x:'magyarázat'}` sor.
+
+Az MIT licenc a programkódra vonatkozik. A tananyag alapjául szolgáló tanári vázlatokra, vaktérképre és tankönyvi forrásokra nem terjed ki.
